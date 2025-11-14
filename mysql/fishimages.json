@@ -1,0 +1,54 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "name": "fish1.jpg",
+      "url": "https://freshwateraquatica.org/products/golden-algae-eater"
+    },
+    {
+      "id": 2,
+      "name": "fish2.jpg",
+      "url": "https://freshwateraquatica.org/products/hillstream-loach"
+    },
+    {
+      "id": 3,
+      "name": "fish3.jpg",
+      "url": "https://freshwateraquatica.org/products/tank-cleaner-fish-sucker-fish-pleco-black"
+    },
+    {
+      "id": 4,
+      "name": "fish4.jpg",
+      "url": "https://freshwateraquatica.org/cdn/shop/files/suckerpleco.png?v=1741858187&width=533"
+    },
+    {
+      "id": 5,
+      "name": "fish5.jpg",
+      "url": "https://freshwateraquatica.org/cdn/shop/products/shortfin-abino-small.jpg?v=1693571135&width=533"
+    },
+    {
+      "id": 6,
+      "name": "fish6.jpg",
+      "url": "https://freshwateraquatica.org/cdn/shop/files/albinosucker.png?v=1741858318"
+    },
+    {
+      "id": 7,
+      "name": "fish7.jpg",
+      "url": "https://freshwateraquatica.org/cdn/shop/products/Panda-Garra-7_1024x1024_1cbd90ff-269b-4889-a264-d7fbcce8b4f9.jpg?v=1693569363&width=533"
+    },
+    {
+      "id": 8,
+      "name": "fish8.jpg",
+      "url": "https://freshwateraquatica.org/cdn/shop/products/Screenshot_243.png?v=1693570237&width=533"
+    },
+    {
+      "id": 9,
+      "name": "fish9.jpg",
+      "url": "https://freshwateraquatica.org/cdn/shop/products/albinocory.png?v=1693571132"
+    },
+    {
+      "id": 10,
+      "name": "fish10.jpg",
+      "url": "https://freshwateraquatica.org/cdn/shop/products/CORYDORAPEPPERfreshwateraquatica_1.png?v=1693570214&width=533"
+    }
+  ]
+}
